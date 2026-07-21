@@ -1,0 +1,328 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 3840 2160" width="100%" height="100%" style="background-color: #f8fafc; font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;">
+  <defs>
+    <!-- Gradients -->
+    <linearGradient id="headerGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="50%" stop-color="#0284c7"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+    
+    <linearGradient id="userGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#f0f9ff"/>
+    </linearGradient>
+    
+    <linearGradient id="backendGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#f0fdf4"/>
+    </linearGradient>
+    
+    <linearGradient id="langgraphGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#f8fafc"/>
+      <stop offset="100%" stop-color="#e0f2fe"/>
+    </linearGradient>
+    
+    <linearGradient id="agentCardGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#f1f5f9"/>
+    </linearGradient>
+
+    <linearGradient id="denseNetGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0284c7"/>
+      <stop offset="100%" stop-color="#0369a1"/>
+    </linearGradient>
+
+    <linearGradient id="geminiGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#7c3aed"/>
+      <stop offset="50%" stop-color="#2563eb"/>
+      <stop offset="100%" stop-color="#06b6d4"/>
+    </linearGradient>
+
+    <linearGradient id="postgresGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#334155"/>
+      <stop offset="100%" stop-color="#1e293b"/>
+    </linearGradient>
+
+    <!-- Drop Shadows -->
+    <filter id="shadow" x="-5%" y="-5%" width="110%" height="110%">
+      <feDropShadow dx="0" dy="8" stdDeviation="12" flood-color="#0f172a" flood-opacity="0.08"/>
+    </filter>
+    
+    <filter id="shadowGlow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="10" stdDeviation="16" flood-color="#0284c7" flood-opacity="0.2"/>
+    </filter>
+
+    <!-- Arrow Markers -->
+    <marker id="arrow" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0284c7"/>
+    </marker>
+
+    <marker id="arrowDark" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#475569"/>
+    </marker>
+    
+    <marker id="arrowGreen" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#16a34a"/>
+    </marker>
+  </defs>
+
+  <!-- ==================== HEADER TITLE BAR ==================== -->
+  <rect x="60" y="50" width="3720" height="140" rx="20" fill="url(#headerGrad)" filter="url(#shadow)"/>
+  <text x="1920" y="115" text-anchor="middle" fill="#ffffff" font-size="44" font-weight="700" letter-spacing="1.5">HealthAssist-AI: Multi-Agent Medical Document Intelligence Platform</text>
+  <text x="1920" y="160" text-anchor="middle" fill="#94a3b8" font-size="22" font-weight="500">IEEE Research &amp; Enterprise Grade Multi-Agent Healthcare Architecture | Streamlit • FastAPI • LangGraph • DenseNet121 • PostgreSQL • Gemini</text>
+
+  <!-- ==================== 1. USER LAYER ==================== -->
+  <g transform="translate(60, 230)">
+    <rect x="0" y="0" width="3720" height="220" rx="20" fill="url(#userGrad)" stroke="#cbd5e1" stroke-width="2" filter="url(#shadow)"/>
+    <rect x="30" y="20" width="280" height="40" rx="8" fill="#0ea5e9"/>
+    <text x="170" y="46" text-anchor="middle" fill="#ffffff" font-size="20" font-weight="700">1. USER LAYER</text>
+
+    <!-- User Types -->
+    <g transform="translate(60, 80)">
+      <rect x="0" y="0" width="480" height="100" rx="16" fill="#ffffff" stroke="#0284c7" stroke-width="2.5"/>
+      <circle cx="60" cy="50" r="30" fill="#e0f2fe"/>
+      <text x="60" y="58" text-anchor="middle" fill="#0284c7" font-size="28">👨‍⚕️</text>
+      <text x="110" y="45" fill="#0f172a" font-size="22" font-weight="700">Users &amp; Practitioners</text>
+      <text x="110" y="75" fill="#64748b" font-size="17">Patients • Doctors • Radiologists • Researchers</text>
+    </g>
+
+    <!-- Arrow -->
+    <path d="M 570 130 L 640 130" stroke="#0284c7" stroke-width="4" marker-end="url(#arrow)"/>
+
+    <!-- Streamlit Frontend App -->
+    <g transform="translate(660, 70)">
+      <rect x="0" y="0" width="2980" height="120" rx="16" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+      <rect x="20" y="15" width="260" height="90" rx="12" fill="#ff4b4b" fill-opacity="0.1" stroke="#ff4b4b" stroke-width="2"/>
+      <text x="150" y="55" text-anchor="middle" fill="#ff4b4b" font-size="22" font-weight="700">Frontend App</text>
+      <text x="150" y="82" text-anchor="middle" fill="#991b1b" font-size="16" font-weight="600">(Streamlit UI Framework)</text>
+
+      <!-- Modules -->
+      <g transform="translate(300, 20)">
+        <g transform="translate(0,0)"><rect width="300" height="80" rx="10" fill="#f8fafc" stroke="#e2e8f0"/><text x="150" y="46" text-anchor="middle" fill="#334155" font-size="18" font-weight="600">🔑 Login / Register</text></g>
+        <g transform="translate(320,0)"><rect width="320" height="80" rx="10" fill="#f8fafc" stroke="#e2e8f0"/><text x="160" y="46" text-anchor="middle" fill="#334155" font-size="18" font-weight="600">📄 Upload Medical Reports</text></g>
+        <g transform="translate(660,0)"><rect width="360" height="80" rx="10" fill="#f8fafc" stroke="#e2e8f0"/><text x="180" y="46" text-anchor="middle" fill="#334155" font-size="18" font-weight="600">🩻 Upload Images (X-ray, CT, MRI)</text></g>
+        <g transform="translate(1040,0)"><rect width="300" height="80" rx="10" fill="#f8fafc" stroke="#e2e8f0"/><text x="150" y="46" text-anchor="middle" fill="#334155" font-size="18" font-weight="600">💬 AI Chat Assistant</text></g>
+        <g transform="translate(1360,0)"><rect width="300" height="80" rx="10" fill="#f8fafc" stroke="#e2e8f0"/><text x="150" y="46" text-anchor="middle" fill="#334155" font-size="18" font-weight="600">📊 Analytics Dashboard</text></g>
+        <g transform="translate(1680,0)"><rect width="300" height="80" rx="10" fill="#f8fafc" stroke="#e2e8f0"/><text x="150" y="46" text-anchor="middle" fill="#334155" font-size="18" font-weight="600">👤 Patient History</text></g>
+        <g transform="translate(2000,0)"><rect width="320" height="80" rx="10" fill="#f8fafc" stroke="#e2e8f0"/><text x="160" y="46" text-anchor="middle" fill="#334155" font-size="18" font-weight="600">🔍 Search Medical Records</text></g>
+      </g>
+    </g>
+  </g>
+
+  <!-- Connective Arrow Layer 1 -> Layer 2 -->
+  <path d="M 1920 450 L 1920 490" stroke="#0284c7" stroke-width="5" stroke-dasharray="8 8" marker-end="url(#arrow)"/>
+  <text x="1940" y="475" fill="#0284c7" font-size="18" font-weight="700">HTTPS / REST API JSON Calls</text>
+
+  <!-- ==================== 2. BACKEND LAYER (FastAPI) ==================== -->
+  <g transform="translate(60, 500)">
+    <rect x="0" y="0" width="3720" height="200" rx="20" fill="url(#backendGrad)" stroke="#86efac" stroke-width="2" filter="url(#shadow)"/>
+    <rect x="30" y="18" width="320" height="40" rx="8" fill="#16a34a"/>
+    <text x="190" y="44" text-anchor="middle" fill="#ffffff" font-size="20" font-weight="700">2. BACKEND LAYER (FastAPI)</text>
+
+    <!-- Services Grid -->
+    <g transform="translate(60, 70)">
+      <g transform="translate(0,0)"><rect width="360" height="100" rx="14" fill="#ffffff" stroke="#bbf7d0" stroke-width="2"/><text x="180" y="45" text-anchor="middle" fill="#15803d" font-size="20" font-weight="700">🔒 Auth Service</text><text x="180" y="73" text-anchor="middle" fill="#64748b" font-size="15">JWT &amp; RBAC Verification</text></g>
+      <g transform="translate(400,0)"><rect width="360" height="100" rx="14" fill="#ffffff" stroke="#bbf7d0" stroke-width="2"/><text x="180" y="45" text-anchor="middle" fill="#15803d" font-size="20" font-weight="700">📁 Upload Service</text><text x="180" y="73" text-anchor="middle" fill="#64748b" font-size="15">PDF &amp; Image Validation</text></g>
+      <g transform="translate(800,0)"><rect width="360" height="100" rx="14" fill="#ffffff" stroke="#bbf7d0" stroke-width="2"/><text x="180" y="45" text-anchor="middle" fill="#15803d" font-size="20" font-weight="700">📝 OCR Service</text><text x="180" y="73" text-anchor="middle" fill="#64748b" font-size="15">Text Extraction Pipeline</text></g>
+      <g transform="translate(1200,0)"><rect width="400" height="100" rx="14" fill="#ffffff" stroke="#bbf7d0" stroke-width="2"/><text x="200" y="45" text-anchor="middle" fill="#15803d" font-size="20" font-weight="700">🩻 Medical Image Service</text><text x="200" y="73" text-anchor="middle" fill="#64748b" font-size="15">DenseNet121 Inference API</text></g>
+      <g transform="translate(1640,0)"><rect width="360" height="100" rx="14" fill="#ffffff" stroke="#bbf7d0" stroke-width="2"/><text x="180" y="45" text-anchor="middle" fill="#15803d" font-size="20" font-weight="700">💬 Chat Service</text><text x="180" y="73" text-anchor="middle" fill="#64748b" font-size="15">AI Assistant Session Manager</text></g>
+      <g transform="translate(2040,0)"><rect width="360" height="100" rx="14" fill="#ffffff" stroke="#bbf7d0" stroke-width="2"/><text x="180" y="45" text-anchor="middle" fill="#15803d" font-size="20" font-weight="700">🧠 RAG Service</text><text x="180" y="73" text-anchor="middle" fill="#64748b" font-size="15">Semantic Retrieval Router</text></g>
+      <g transform="translate(2440,0)"><rect width="360" height="100" rx="14" fill="#ffffff" stroke="#bbf7d0" stroke-width="2"/><text x="180" y="45" text-anchor="middle" fill="#15803d" font-size="20" font-weight="700">📈 Analytics Service</text><text x="180" y="73" text-anchor="middle" fill="#64748b" font-size="15">System Diagnostics Metrics</text></g>
+      <g transform="translate(2840,0)"><rect width="400" height="100" rx="14" fill="#ffffff" stroke="#bbf7d0" stroke-width="2"/><text x="200" y="45" text-anchor="middle" fill="#15803d" font-size="20" font-weight="700">📋 Patient Records API</text><text x="200" y="73" text-anchor="middle" fill="#64748b" font-size="15">PostgreSQL Data Access</text></g>
+    </g>
+  </g>
+
+  <!-- Connective Arrow Layer 2 -> Layer 3 -->
+  <path d="M 1920 700 L 1920 740" stroke="#16a34a" stroke-width="5" stroke-dasharray="8 8" marker-end="url(#arrowGreen)"/>
+  <text x="1940" y="725" fill="#15803d" font-size="18" font-weight="700">Invoke LangGraph Workflow Engine</text>
+
+  <!-- ==================== 3. LANGGRAPH MULTI-AGENT SYSTEM & 4. DATA PIPELINE ==================== -->
+  <g transform="translate(60, 750)">
+    <rect x="0" y="0" width="3720" height="920" rx="24" fill="url(#langgraphGrad)" stroke="#38bdf8" stroke-width="3" filter="url(#shadowGlow)"/>
+    
+    <!-- Outer Container Header -->
+    <rect x="40" y="24" width="480" height="46" rx="10" fill="#0284c7"/>
+    <text x="280" y="55" text-anchor="middle" fill="#ffffff" font-size="22" font-weight="700">3. LANGGRAPH MULTI-AGENT SYSTEM</text>
+
+    <!-- Coordinator Agent -->
+    <g transform="translate(1560, 90)">
+      <rect x="0" y="0" width="600" height="100" rx="18" fill="#0f172a" stroke="#38bdf8" stroke-width="3"/>
+      <circle cx="60" cy="50" r="30" fill="#0284c7"/>
+      <text x="60" y="58" text-anchor="middle" fill="#ffffff" font-size="26">🎯</text>
+      <text x="110" y="45" fill="#ffffff" font-size="24" font-weight="700">Coordinator Agent</text>
+      <text x="110" y="75" fill="#94a3b8" font-size="16">Orchestrates Task Routing &amp; State Aggregation</text>
+    </g>
+
+    <!-- Parallel Execution Fan-Out Arrows -->
+    <path d="M 1860 190 L 1860 220 L 580 220 L 580 260" stroke="#0284c7" stroke-width="4" fill="none" marker-end="url(#arrow)"/>
+    <path d="M 1860 190 L 1860 260" stroke="#0284c7" stroke-width="4" fill="none" marker-end="url(#arrow)"/>
+    <path d="M 1860 190 L 1860 220 L 3140 220 L 3140 260" stroke="#0284c7" stroke-width="4" fill="none" marker-end="url(#arrow)"/>
+    <text x="1860" y="212" text-anchor="middle" fill="#0284c7" font-size="17" font-weight="700">⚡ Parallel Execution</text>
+
+    <!-- THREE PARALLEL AGENTS -->
+    <!-- Agent 1: Document Analysis -->
+    <g transform="translate(100, 260)">
+      <rect x="0" y="0" width="960" height="320" rx="20" fill="url(#agentCardGrad)" stroke="#cbd5e1" stroke-width="2" filter="url(#shadow)"/>
+      <rect x="25" y="20" width="910" height="60" rx="12" fill="#e0f2fe"/>
+      <text x="480" y="58" text-anchor="middle" fill="#0369a1" font-size="22" font-weight="700">📑 Document Analysis Agent</text>
+      <g transform="translate(40, 100)">
+        <text x="0" y="30" fill="#334155" font-size="18" font-weight="600">• Parse PDF Medical Reports &amp; Unstructured Text</text>
+        <text x="0" y="65" fill="#334155" font-size="18" font-weight="600">• Extract Clinical Entities &amp; Medical Metrics</text>
+        <text x="0" y="100" fill="#334155" font-size="18" font-weight="600">• Identify Clinical Sections (History, Symptoms, Lab Results)</text>
+      </g>
+      <!-- Pipeline sub-box -->
+      <g transform="translate(40, 220)">
+        <rect x="0" y="0" width="880" height="70" rx="10" fill="#ffffff" stroke="#93c5fd"/>
+        <text x="440" y="42" text-anchor="middle" fill="#1e40af" font-size="16" font-weight="700">Pipeline: Medical Report ➔ OCR ➔ Text Cleaning ➔ Section Chunking</text>
+      </g>
+    </g>
+
+    <!-- Agent 2: Retriever Agent -->
+    <g transform="translate(1380, 260)">
+      <rect x="0" y="0" width="960" height="320" rx="20" fill="url(#agentCardGrad)" stroke="#cbd5e1" stroke-width="2" filter="url(#shadow)"/>
+      <rect x="25" y="20" width="910" height="60" rx="12" fill="#e0f2fe"/>
+      <text x="480" y="58" text-anchor="middle" fill="#0369a1" font-size="22" font-weight="700">🔎 Retriever Agent</text>
+      <g transform="translate(40, 100)">
+        <text x="0" y="30" fill="#334155" font-size="18" font-weight="600">• Vector Search with BGE Embeddings</text>
+        <text x="0" y="65" fill="#334155" font-size="18" font-weight="600">• Retrieve Contextual Medical Chunks</text>
+        <text x="0" y="100" fill="#334155" font-size="18" font-weight="600">• Dynamic RAG Context &amp; Clinical Guidelines Selection</text>
+      </g>
+      <!-- Pipeline sub-box -->
+      <g transform="translate(40, 220)">
+        <rect x="0" y="0" width="880" height="70" rx="10" fill="#ffffff" stroke="#93c5fd"/>
+        <text x="440" y="42" text-anchor="middle" fill="#1e40af" font-size="16" font-weight="700">Pipeline: Query ➔ BGE Embeddings ➔ pgvector / PostgreSQL ➔ Ranked Context</text>
+      </g>
+    </g>
+
+    <!-- Agent 3: Medical Image Analysis Agent (DenseNet121) -->
+    <g transform="translate(2660, 260)">
+      <rect x="0" y="0" width="960" height="320" rx="20" fill="url(#agentCardGrad)" stroke="#cbd5e1" stroke-width="2" filter="url(#shadow)"/>
+      <rect x="25" y="20" width="910" height="60" rx="12" fill="url(#denseNetGrad)"/>
+      <text x="480" y="58" text-anchor="middle" fill="#ffffff" font-size="22" font-weight="700">🩻 Medical Image Analysis Agent (DenseNet121 CNN)</text>
+      <g transform="translate(40, 100)">
+        <text x="0" y="30" fill="#334155" font-size="18" font-weight="600">• Deep CNN Feature Extraction (Chest X-Ray, CT, MRI)</text>
+        <text x="0" y="65" fill="#334155" font-size="18" font-weight="600">• Detect Abnormality Heatmaps &amp; Lesion Markers</text>
+        <text x="0" y="100" fill="#334155" font-size="18" font-weight="600">• Generate Feature Vectors &amp; Disease Probabilities</text>
+      </g>
+      <!-- Pipeline sub-box -->
+      <g transform="translate(40, 220)">
+        <rect x="0" y="0" width="880" height="70" rx="10" fill="#ffffff" stroke="#38bdf8"/>
+        <text x="440" y="42" text-anchor="middle" fill="#0369a1" font-size="16" font-weight="700">Pipeline: Image Input ➔ DenseNet121 CNN ➔ Feature Map ➔ Classification Output</text>
+      </g>
+    </g>
+
+    <!-- Converging Arrows to Medical Reasoning Agent -->
+    <path d="M 580 580 L 580 620 L 1860 620 L 1860 660" stroke="#0284c7" stroke-width="4" fill="none" marker-end="url(#arrow)"/>
+    <path d="M 1860 580 L 1860 660" stroke="#0284c7" stroke-width="4" fill="none" marker-end="url(#arrow)"/>
+    <path d="M 3140 580 L 3140 620 L 1860 620 L 1860 660" stroke="#0284c7" stroke-width="4" fill="none" marker-end="url(#arrow)"/>
+
+    <!-- Medical Reasoning Agent (Gemini Powered) -->
+    <g transform="translate(1380, 660)">
+      <rect x="0" y="0" width="960" height="110" rx="18" fill="url(#geminiGrad)" filter="url(#shadowGlow)"/>
+      <circle cx="60" cy="55" r="32" fill="#ffffff" fill-opacity="0.2"/>
+      <text x="60" y="65" text-anchor="middle" fill="#ffffff" font-size="30">♊</text>
+      <text x="110" y="48" fill="#ffffff" font-size="24" font-weight="700">Medical Reasoning Agent (Google Gemini LLM)</text>
+      <text x="110" y="80" fill="#e0f2fe" font-size="16">Synthesizes OCR Text + DenseNet121 Image Features + Retrieved RAG Context</text>
+    </g>
+
+    <!-- Arrow -->
+    <path d="M 1860 770 L 1860 800" stroke="#0284c7" stroke-width="4" marker-end="url(#arrow)"/>
+
+    <!-- Response Validation Agent -->
+    <g transform="translate(1480, 800)">
+      <rect x="0" y="0" width="760" height="90" rx="16" fill="#ffffff" stroke="#16a34a" stroke-width="3" filter="url(#shadow)"/>
+      <circle cx="50" cy="45" r="25" fill="#dcfce7"/>
+      <text x="50" y="53" text-anchor="middle" fill="#16a34a" font-size="24">🛡️</text>
+      <text x="90" y="40" fill="#0f172a" font-size="22" font-weight="700">Response Validation Agent</text>
+      <text x="90" y="68" fill="#64748b" font-size="16">Validates Medical Evidence • Removes Hallucinations • Checks Clinical Guardrails</text>
+    </g>
+  </g>
+
+  <!-- Connective Arrow Layer 3 -> Output & Layer 5/6 -->
+  <path d="M 1920 1670 L 1920 1710" stroke="#0284c7" stroke-width="5" marker-end="url(#arrow)"/>
+
+  <!-- ==================== FINAL AI RESPONSE OUTPUT BOX ==================== -->
+  <g transform="translate(1260, 1710)">
+    <rect x="0" y="0" width="1320" height="100" rx="16" fill="#0f172a" stroke="#38bdf8" stroke-width="2" filter="url(#shadow)"/>
+    <text x="660" y="38" text-anchor="middle" fill="#38bdf8" font-size="22" font-weight="700">✨ Final Validated AI Response</text>
+    <text x="660" y="72" text-anchor="middle" fill="#ffffff" font-size="18">Medical Summary • Diagnostic Findings • Disease Risk Assessment • Clinical Recommendations • Literature Citations</text>
+  </g>
+
+  <!-- ==================== 5. DATABASE LAYER & 6. EXTERNAL SERVICES & 7. SECURITY & 8. DEPLOYMENT ==================== -->
+  <!-- Left Side: PostgreSQL Database Layer -->
+  <g transform="translate(60, 1840)">
+    <rect x="0" y="0" width="1180" height="270" rx="20" fill="url(#postgresGrad)" stroke="#475569" stroke-width="2" filter="url(#shadow)"/>
+    <rect x="25" y="18" width="280" height="36" rx="8" fill="#0ea5e9"/>
+    <text x="165" y="42" text-anchor="middle" fill="#ffffff" font-size="18" font-weight="700">5. DATABASE LAYER</text>
+    
+    <g transform="translate(40, 75)">
+      <text x="0" y="30" fill="#38bdf8" font-size="22" font-weight="700">🐘 PostgreSQL Database &amp; Vector Store</text>
+      <g transform="translate(0, 50)">
+        <rect x="0" y="0" width="250" height="50" rx="8" fill="#334155"/><text x="125" y="32" text-anchor="middle" fill="#ffffff" font-size="16">Users Table</text>
+        <rect x="270" y="0" width="250" height="50" rx="8" fill="#334155"/><text x="395" y="32" text-anchor="middle" fill="#ffffff" font-size="16">Medical Reports</text>
+        <rect x="540" y="0" width="250" height="50" rx="8" fill="#334155"/><text x="665" y="32" text-anchor="middle" fill="#ffffff" font-size="16">Embeddings (BGE)</text>
+        <rect x="810" y="0" width="250" height="50" rx="8" fill="#334155"/><text x="935" y="32" text-anchor="middle" fill="#ffffff" font-size="16">Patient History</text>
+        <rect x="0" y="65" width="250" height="50" rx="8" fill="#334155"/><text x="125" y="97" text-anchor="middle" fill="#ffffff" font-size="16">Chat History</text>
+        <rect x="270" y="65" width="250" height="50" rx="8" fill="#334155"/><text x="395" y="97" text-anchor="middle" fill="#ffffff" font-size="16">Analytics Logs</text>
+        <rect x="540" y="65" width="250" height="50" rx="8" fill="#334155"/><text x="665" y="97" text-anchor="middle" fill="#ffffff" font-size="16">Medical Images</text>
+        <rect x="810" y="65" width="250" height="50" rx="8" fill="#334155"/><text x="935" y="97" text-anchor="middle" fill="#ffffff" font-size="16">Predictions Log</text>
+      </g>
+    </g>
+  </g>
+
+  <!-- Middle: External AI Services & Knowledge Base -->
+  <g transform="translate(1300, 1840)">
+    <rect x="0" y="0" width="1240" height="270" rx="20" fill="#ffffff" stroke="#cbd5e1" stroke-width="2" filter="url(#shadow)"/>
+    <rect x="25" y="18" width="340" height="36" rx="8" fill="#7c3aed"/>
+    <text x="195" y="42" text-anchor="middle" fill="#ffffff" font-size="18" font-weight="700">6. EXTERNAL AI SERVICES</text>
+
+    <g transform="translate(40, 75)">
+      <!-- Gemini Block -->
+      <rect x="0" y="0" width="560" height="160" rx="16" fill="#f8fafc" stroke="#c084fc" stroke-width="2"/>
+      <text x="280" y="40" text-anchor="middle" fill="#7c3aed" font-size="20" font-weight="700">♊ Google Gemini AI Engine</text>
+      <text x="280" y="75" text-anchor="middle" fill="#475569" font-size="16">• Medical Reasoning &amp; Contextual Synthesis</text>
+      <text x="280" y="105" text-anchor="middle" fill="#475569" font-size="16">• Multi-modal Interpretation &amp; Summarization</text>
+      <text x="280" y="135" text-anchor="middle" fill="#475569" font-size="16">• Question Answering &amp; Citations</text>
+
+      <!-- Knowledge Base Block -->
+      <rect x="600" y="0" width="560" height="160" rx="16" fill="#f8fafc" stroke="#93c5fd" stroke-width="2"/>
+      <text x="880" y="40" text-anchor="middle" fill="#0284c7" font-size="20" font-weight="700">📚 Medical Knowledge Base</text>
+      <text x="880" y="75" text-anchor="middle" fill="#475569" font-size="16">• PubMed &amp; IEEE Clinical Guidelines</text>
+      <text x="880" y="105" text-anchor="middle" fill="#475569" font-size="16">• Diagnostic Coding &amp; Literature</text>
+      <text x="880" y="135" text-anchor="middle" fill="#475569" font-size="16">• Trusted Medical Reference Corpora</text>
+    </g>
+  </g>
+
+  <!-- Right Side: 7. Security & 8. Deployment Stack -->
+  <g transform="translate(2600, 1840)">
+    <rect x="0" y="0" width="1180" height="270" rx="20" fill="#ffffff" stroke="#cbd5e1" stroke-width="2" filter="url(#shadow)"/>
+    
+    <!-- Security Box -->
+    <g transform="translate(25, 20)">
+      <rect x="0" y="0" width="540" height="225" rx="14" fill="#f0fdf4" stroke="#86efac"/>
+      <rect x="15" y="12" width="220" height="32" rx="6" fill="#16a34a"/>
+      <text x="125" y="34" text-anchor="middle" fill="#ffffff" font-size="16" font-weight="700">7. SECURITY</text>
+      <g transform="translate(20, 60)">
+        <text x="0" y="24" fill="#166534" font-size="16" font-weight="600">✔ JWT Authentication &amp; OAuth2</text>
+        <text x="0" y="54" fill="#166534" font-size="16" font-weight="600">✔ Role-Based Access Control (RBAC)</text>
+        <text x="0" y="84" fill="#166534" font-size="16" font-weight="600">✔ Bcrypt Password Hashing</text>
+        <text x="0" y="114" fill="#166534" font-size="16" font-weight="600">✔ Input Sanitization &amp; Validation</text>
+        <text x="0" y="144" fill="#166534" font-size="16" font-weight="600">✔ AES-256 Encrypted Storage &amp; Audit Logging</text>
+      </g>
+    </g>
+
+    <!-- Deployment Box -->
+    <g transform="translate(590, 20)">
+      <rect x="0" y="0" width="560" height="225" rx="14" fill="#f0f9ff" stroke="#7dd3fc"/>
+      <rect x="15" y="12" width="240" height="32" rx="6" fill="#0284c7"/>
+      <text x="135" y="34" text-anchor="middle" fill="#ffffff" font-size="16" font-weight="700">8. DEPLOYMENT STACK</text>
+      <g transform="translate(20, 60)">
+        <text x="0" y="24" fill="#0369a1" font-size="16" font-weight="600">🐳 Docker &amp; Docker Compose</text>
+        <text x="0" y="54" fill="#0369a1" font-size="16" font-weight="600">⚡ FastAPI Backend Engine</text>
+        <text x="0" y="84" fill="#0369a1" font-size="16" font-weight="600">🎨 Streamlit Web Application</text>
+        <text x="0" y="114" fill="#0369a1" font-size="16" font-weight="600">🔀 LangGraph Multi-Agent Orchestration</text>
+        <text x="0" y="144" fill="#0369a1" font-size="16" font-weight="600">🧠 DenseNet121 CNN + Gemini API</text>
+      </g>
+    </g>
+  </g>
+</svg>
